@@ -13,7 +13,7 @@ canonical: ""
     <p class="subtitle">Stoat's premier moderation bot</p>
     <div class="hero-buttons">
         <a href="https://stoat.chat/bot/01FHGJ3NPP7XANQQH8C2BE44ZY" class="button">Add to Server</a>
-        <a href="https://stoat.chat/bot/01FHGJ3NPP7XANQQH8C2BE44ZY" class="button button-secondary">Open Dashboard</a>
+        <a href="/dashboard" class="button button-secondary">Open Dashboard</a>
     </div>
 </div>
 
